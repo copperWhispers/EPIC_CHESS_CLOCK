@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ayreRCmtAOmqD52CTEP3">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Rm4MvALghWI-I9nvewMU-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00FF80;" value="AUDIO AMP" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFF66;" value="Sound Source Analog" vertex="1">
+          <mxGeometry height="60" width="120" x="375" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sound Source MCU" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Daft Punk Effect" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Filters" vertex="1">
+          <mxGeometry height="60" width="120" x="218" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Amplitude and Dynamics" vertex="1">
+          <mxGeometry height="60" width="120" x="363" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Modulation" vertex="1">
+          <mxGeometry height="60" width="120" x="513" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Drum Synthesis" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MIDI and Control interfaces" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1350" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Polyphonic MCU" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1490" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Effects" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1660" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sequencing and Clock" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="1930" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-13" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Power and Grounding 100 Circuits" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="2120" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Mechanical Input Surfaces" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="2330" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Calibration, Measurement and Cleaning." vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="2410" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCC99;" value="How to choose an oscillator for sound projects" vertex="1">
+          <mxGeometry height="60" width="120" x="835" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCC99;" value="How to generate various Voltage source for controlling a Voltage controlled Oscillator" vertex="1">
+          <mxGeometry height="100" width="120" x="985" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCC99;" value="ICs that suits this, PWM, PPM, ppl, ttl, OPAMPS and the relationship between CV and the output frequency." vertex="1">
+          <mxGeometry height="100" width="120" x="1135" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-19" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#33FF33;" value="Get in motion, learn the basics, get an idea of what people want." vertex="1">
+          <mxGeometry height="60" width="220" x="-130" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-20" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="Main Channel" vertex="1">
+          <mxGeometry height="80" width="120" x="365" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-21" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="Explanatory Channel" vertex="1">
+          <mxGeometry height="80" width="160" x="1030" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-22" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="Aims" vertex="1">
+          <mxGeometry height="80" width="120" x="-80" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Generate the reference sound producing module that I can then base the whole series onto." vertex="1">
+          <mxGeometry height="60" width="220" x="-120" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-24" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Learn and explain the basics of wave shaping to deepen understanding of the subject." vertex="1">
+          <mxGeometry height="60" width="220" x="-130" y="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCC99;" value="Getting a signal to be audible." vertex="1">
+          <mxGeometry height="60" width="120" x="1050" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#33FF33;" value="VID001" vertex="1">
+          <mxGeometry height="80" width="120" x="-380" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="VID002" vertex="1">
+          <mxGeometry height="80" width="120" x="-370" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFCC99;" value="Power Levels to be used" vertex="1">
+          <mxGeometry height="100" width="120" x="1285" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="How to control the volume of this signal and scale it to line voltage level." vertex="1">
+          <mxGeometry height="100" width="120" x="1430" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Rm4MvALghWI-I9nvewMU-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Exact deep dive into all the maths of everything and circuit topologies." vertex="1">
+          <mxGeometry height="100" width="120" x="1135" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0000FF;" value="" vertex="1">
+          <mxGeometry height="30" width="3255" x="-485" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0000FF;" value="" vertex="1">
+          <mxGeometry height="30" width="3255" x="-485" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--4" parent="1" style="shape=hexagon;perimeter=hexagonPerimeter2;whiteSpace=wrap;html=1;fixedSize=1;" value="Schematic" vertex="1">
+          <mxGeometry height="80" width="160" x="2010" y="-150" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--12" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--13" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--14" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FF66;" value="12V PSU" vertex="1">
+          <mxGeometry height="60" width="120" x="1690" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--19" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#33FF33;" value="6V VDIV VIRT GND" vertex="1">
+          <mxGeometry height="60" width="120" x="2280" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--20" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#33FF33;" value="+/-6V PREAMP" vertex="1">
+          <mxGeometry height="60" width="120" x="2280" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--15" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#66FF66;" value="Resistors Ladder with buttons, all buffered" vertex="1">
+          <mxGeometry height="60" width="120" x="1690" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--21" edge="1" parent="1" source="87EctXj5cHHICF8CYWB--9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="87EctXj5cHHICF8CYWB--7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#33FF33;" value="555 Timer&amp;nbsp; OSC" vertex="1">
+          <mxGeometry height="60" width="120" x="1985" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="87EctXj5cHHICF8CYWB--11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Audio Amp" vertex="1">
+          <mxGeometry height="60" width="120" x="2440" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
